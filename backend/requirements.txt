@@ -1,0 +1,7 @@
+Flask
+google-api-python-client
+pyttsx3
+SpeechRecognition
+faiss-cpu
+langchain
+openai
